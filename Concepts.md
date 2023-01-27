@@ -1,0 +1,14 @@
+- A **Destination** is a named location.
+  - It must have a position. This can be a set of coordinates, the target world's spawn, or the player's spawn if it exists in the target world, otherwise defaulting to the world spawn.
+  - It must have a target world.
+  - It can optionally have a message that is sent privately to the player upon teleportation.
+- A **Rule** is a set of destinations with some world source conditions.
+  - It must have at least one destination.
+  - It can optionally have a set of world source conditions. If any of these conditions match, the rule will pass filtering and have a chance to be chosen.
+    - For example, a world source of `minecraft:overworld` would match if the player is in the overworld.
+    - World sources can be inverted, meaning that they will match if the player *isn't* in the given world.
+    - A rule without any world sources will pass filtering automatically.
+- An **Edible** is a set of rules with an optional item matcher.
+  - Edibles with an item matcher are checked against within the internal eating system.
+  - Upon triggering, an edible's rules are filtered by the world sources. The resulting rule has one of its destinations chosen randomly for the player to teleport to.
+    - It is technically an error to pass filtering with more than one rule. The first rule in the resulting list will be chosen. Any occurrences of more than one rule passing filtering will be output to the log as a warning.
