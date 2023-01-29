@@ -1,6 +1,6 @@
 This page walks through the schema to create edibles in JSON. For code, use the builder API and its accompanying documentation. It is also highly recommended to read the [Concepts](Concepts) page before this one.
 
-**You must put edible files in the `edible` folder of your data pack!**
+**You must put edible files in the `edibles` folder of your data pack!**
 
 ## Destinations
 
