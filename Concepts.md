@@ -1,5 +1,5 @@
 - A **Destination** is a named location.
-  - It must have a position. This can be a set of coordinates, the target world's spawn, or the player's spawn if it exists in the target world, otherwise defaulting to the world spawn.
+  - It must have a position. This can be a set of coordinates, the target world's spawn, the player's spawn if it exists in the target world (defaults to world spawn), or the player's same coordinates with an adjusted Y value.
   - It must have a target world.
   - It can optionally have a message that is sent privately to the player upon teleportation.
 - A **Rule** is a set of destinations with some world source conditions.
