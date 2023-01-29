@@ -4,7 +4,7 @@ This page walks through the schema to create edibles in JSON. For code, use the 
 
 ## Destinations
 
-You can specify the location type with `location`. Valid locations are `world_spawn`, `player_spawn`, and `position`. If you're using `position`, however, you don't need to specify it under the `location` key, as this will be automatically inferred from specifying coordinates.
+You can specify the location type with `location`. Valid locations are `world_spawn`, `player_spawn`, `mirror`, and `position`. If you're using `position`, however, you don't need to specify it under the `location` key, as this will be automatically inferred from specifying coordinates.
 
 You can specify position coordinates with the `x`, `y`, and `z` keys or with a single `pos` key, a list of integers in `[x, y, z]` format.
 
